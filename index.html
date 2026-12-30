@@ -1,27 +1,241 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ramdhanlabs</title>
-<meta name="description" content="ramdhanlabs. Segera hadir.">
-<meta name="theme-color" content="#0e0e0d">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%2310100f'/%3E%3Cpath d='M5 18v4m5-10v16m5-20v24m5-17v10m5-15v20m5-15v10m5-7v4' fill='none' stroke='%23e2be89' stroke-linecap='round' stroke-width='2.4'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond&family=DM+Sans:wght@400;700&display=swap">
-<style>
-*{box-sizing:border-box;margin:0}
-body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;gap:3rem;padding:clamp(1.5rem,5vw,4rem) 7%;background:#0e0e0d;color:#f8f6ef;font:1rem/1.5 "DM Sans",Arial,sans-serif;-webkit-font-smoothing:antialiased}
-.logo{display:flex;align-items:center;gap:.65rem;font-size:1.54rem;font-weight:700;letter-spacing:-.061em}
-.logo svg{width:2.1rem;height:2.1rem;color:#e0bd87}
-h1{font:400 clamp(4rem,13vw,11rem)/.95 "Cormorant Garamond",Georgia,serif;letter-spacing:-.042em}
-a{color:#e0bd87;text-decoration:none;border-bottom:1px solid #e0bd8780;padding-block:.6rem;overflow-wrap:anywhere}
-a:hover{color:#efd3a6}
-a:focus-visible{outline:3px solid #bd873a;outline-offset:5px;border-radius:3px}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10100f">
+  <meta name="author" content="M. Ramdhani M">
+  <title>ramdhanlabs — M. Ramdhani M</title>
+  <meta name="description" content="Perjalanan artistik M. Ramdhani M dari teater dan musik klasik ke rekaman lapangan, pengarsipan bunyi, dan meditasi.">
+  <meta property="og:title" content="ramdhanlabs — M. Ramdhani M">
+  <meta property="og:description" content="Perjalanan artistik M. Ramdhani M dari teater dan musik klasik ke rekaman lapangan, pengarsipan bunyi, dan meditasi.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <link rel="icon" href="ikon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/CormorantGaramond_400Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
 </head>
-<body>
-<header class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 18v4m5-10v16m5-20v24m5-17v10m5-15v20m5-15v10m5-7v4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.4"/></svg>ramdhanlabs</header>
-<main><h1>Segera hadir</h1></main>
-<footer><a href="mailto:muhammadramdhanim@gmail.com">muhammadramdhanim@gmail.com</a></footer>
+<body class="home" id="atas">
+  <a class="skip" href="#utama">Lewati ke isi</a>
+  <header class="mast" id="mast">
+    <div class="wrap mast-row">
+      <a class="logo" aria-label="ramdhanlabs, beranda" href="index.html"><svg class="i-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 10v4m3-8v12M7 3v18m3-14v10m3-15v20m3-16v12m3-10v8m3-6v4"/></svg><span>ramdhanlabs</span></a>
+      <nav id="menu" aria-label="Menu utama">
+        <a href="#atas" data-section="atas" aria-current="page">Beranda</a>
+        <a href="#perjalanan" data-section="perjalanan">Perjalanan</a>
+        <a href="#karya" data-section="karya">Karya</a>
+        <a href="tulisan.html" data-section="pilihan" >Tulisan</a>
+        <a href="#eksplorasi" class="mobile-link">Eksplorasi</a>
+        <a href="#spiritual" class="mobile-link">Musik dan spiritual</a>
+        <a href="#kontak" class="mobile-link">Kontak</a>
+      </nav>
+      <div class="actions">
+        <button class="icon-btn search-open" type="button" aria-label="Cari tulisan" aria-haspopup="dialog" title="Cari tulisan"><svg class="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 10.5a7 7 0 1 1-14 0 7 7 0 1 1 14 0ZM16 16l5 5"/></svg></button>
+        <a class="contact" href="#kontak"><svg class="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2ZM3 7l9 6 9-6"/></svg> Kontak</a>
+        <button class="icon-btn nav-toggle" type="button" aria-label="Buka menu" aria-controls="menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <main id="utama">
+  <section class="hero" aria-labelledby="main-title">
+    <div class="stage"><img src="foto/panggung.jpg" fetchpriority="high" width="1600" height="960" alt="M. Ramdhani M menata bunyi di panggung dengan laptop dan pengendali musik"></div>
+    <div class="wrap opening">
+      <p class="label"><img src="aksara.svg" alt="ramdhanlabs dalam aksara Jawa" width="148" height="37">M. Ramdhani M</p>
+      <h1 id="main-title">Mendengarkan dunia,<br><em>menyelami batin.</em></h1>
+      <p class="lead">Saya merekam bunyi sehari-hari di Tangerang Selatan, Jakarta, dan sekitarnya, lalu mendengarkannya kembali sebagai meditasi.</p>
+      <div class="cta-row">
+        <a class="btn btn-gold" href="#karya"><svg class="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16l13-8Z"/></svg> Dengar karya</a>
+        <a class="line-link" href="tulisan.html">Baca tulisan</a>
+      </div>
+    </div>
+    <canvas class="threads" aria-hidden="true"></canvas>
+  </section>
+  <section class="story" id="tentang" aria-labelledby="judul-tentang">
+    <div class="wrap split" id="perjalanan">
+      <div class="intro">
+        <p class="label">Perjalanan artistik</p>
+        <h2 id="judul-tentang">Dari panggung <em>ke ruang dengar</em></h2>
+        <p>Saya mulai bermain teater pada 2004. Pada 2006, saya mulai menyukai musik, terutama musik klasik. Dari situ perjalanan artistik saya berkembang bersama Teater eL Na’ma, Teater Mandiri, dan Lab Teater Ciputat.</p>
+        <p>Di luar panggung, saya merekam lanskap bunyi di Tangerang Selatan, Jakarta, dan sekitarnya. Bunyi stasiun, pasar, dan rumah tua di Lengkong kemudian saya bawa kembali ke panggung.</p>
+        <p>Sekarang saya merasa bunyi lingkungan, ketika diarsipkan, menjadi audio yang cocok didengar sebagai sebuah meditasi. Ini yang ingin saya gali lebih dalam dan lebih luas.</p>
+        <a class="line-link" href="lanskap-suara.html">Baca esai lanskap suara</a>
+      </div>
+      <div class="profile">
+        <div class="portrait"><img loading="lazy" src="foto/potret.jpg" width="800" height="1000" alt="Potret M. Ramdhani M"></div>
+        <h3>M. Ramdhani M</h3>
+        <p>Lulusan Tafsir Hadis UIN Syarif Hidayatullah Jakarta.</p>
+        <a class="line-link" href="mailto:muhammadramdhanim@gmail.com?subject=Permintaan%20CV"><svg class="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2ZM3 7l9 6 9-6"/></svg> Minta CV lewat email</a>
+      </div>
+    </div>
+  </section>
+  <section class="works dark" id="karya" aria-labelledby="judul-karya">
+    <div class="wrap">
+      <div class="row">
+        <h2 id="judul-karya">Karya</h2>
+        <a class="line-link" href="https://www.youtube.com/@ramdhanlabs" target="_blank" rel="noopener noreferrer"><svg class="i-youtube" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12c0 7 0 7-10 7S2 19 2 12s0-7 10-7 10 0 10 7ZM10 9v6l5-3Z"/></svg> Kanal YouTube</a>
+      </div>
+      <div class="tracks"><div class="track" data-audio="audio/urban-betawi-kontradiktif.mp3" data-name="Urban Betawi Kontradiktif">
+      <button type="button" class="play-audio" aria-label="Putar Urban Betawi Kontradiktif"><span class="i-play"><svg class="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16l13-8Z"/></svg></span><span class="i-pause"><svg class="i-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg></span></button>
+      <div class="track-body"><div class="track-head"><h3>Urban Betawi Kontradiktif</h3><span class="time"><span class="now">0.00</span> / 3.29</span></div>
+      <div class="wave"><svg viewBox="0 0 598 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0" y="44.5" width="3" height="11"/><rect x="5" y="29" width="3" height="42"/><rect x="10" y="30" width="3" height="40"/><rect x="15" y="25" width="3" height="50"/><rect x="20" y="26" width="3" height="48"/><rect x="25" y="27" width="3" height="46"/><rect x="30" y="27" width="3" height="46"/><rect x="35" y="30.5" width="3" height="39"/><rect x="40" y="31.5" width="3" height="37"/><rect x="45" y="26" width="3" height="48"/><rect x="50" y="23" width="3" height="54"/><rect x="55" y="20" width="3" height="60"/><rect x="60" y="26.5" width="3" height="47"/><rect x="65" y="19" width="3" height="62"/><rect x="70" y="24.5" width="3" height="51"/><rect x="75" y="22.5" width="3" height="55"/><rect x="80" y="22.5" width="3" height="55"/><rect x="85" y="20.5" width="3" height="59"/><rect x="90" y="22" width="3" height="56"/><rect x="95" y="22" width="3" height="56"/><rect x="100" y="22.5" width="3" height="55"/><rect x="105" y="21" width="3" height="58"/><rect x="110" y="21.5" width="3" height="57"/><rect x="115" y="19" width="3" height="62"/><rect x="120" y="19.5" width="3" height="61"/><rect x="125" y="11" width="3" height="78"/><rect x="130" y="18" width="3" height="64"/><rect x="135" y="17" width="3" height="66"/><rect x="140" y="17" width="3" height="66"/><rect x="145" y="13.5" width="3" height="73"/><rect x="150" y="19.5" width="3" height="61"/><rect x="155" y="17.5" width="3" height="65"/><rect x="160" y="21" width="3" height="58"/><rect x="165" y="10" width="3" height="80"/><rect x="170" y="14" width="3" height="72"/><rect x="175" y="20.5" width="3" height="59"/><rect x="180" y="29" width="3" height="42"/><rect x="185" y="23" width="3" height="54"/><rect x="190" y="27" width="3" height="46"/><rect x="195" y="29.5" width="3" height="41"/><rect x="200" y="27.5" width="3" height="45"/><rect x="205" y="25" width="3" height="50"/><rect x="210" y="23.5" width="3" height="53"/><rect x="215" y="19.5" width="3" height="61"/><rect x="220" y="27" width="3" height="46"/><rect x="225" y="20" width="3" height="60"/><rect x="230" y="27.5" width="3" height="45"/><rect x="235" y="28.5" width="3" height="43"/><rect x="240" y="26.5" width="3" height="47"/><rect x="245" y="25" width="3" height="50"/><rect x="250" y="23" width="3" height="54"/><rect x="255" y="26" width="3" height="48"/><rect x="260" y="24" width="3" height="52"/><rect x="265" y="28" width="3" height="44"/><rect x="270" y="18" width="3" height="64"/><rect x="275" y="6" width="3" height="88"/><rect x="280" y="12.5" width="3" height="75"/><rect x="285" y="10.5" width="3" height="79"/><rect x="290" y="7" width="3" height="86"/><rect x="295" y="8.5" width="3" height="83"/><rect x="300" y="11.5" width="3" height="77"/><rect x="305" y="9" width="3" height="82"/><rect x="310" y="5" width="3" height="90"/><rect x="315" y="6" width="3" height="88"/><rect x="320" y="8" width="3" height="84"/><rect x="325" y="8.5" width="3" height="83"/><rect x="330" y="4" width="3" height="92"/><rect x="335" y="8" width="3" height="84"/><rect x="340" y="9" width="3" height="82"/><rect x="345" y="8" width="3" height="84"/><rect x="350" y="4" width="3" height="92"/><rect x="355" y="7" width="3" height="86"/><rect x="360" y="8" width="3" height="84"/><rect x="365" y="6" width="3" height="88"/><rect x="370" y="19" width="3" height="62"/><rect x="375" y="21.5" width="3" height="57"/><rect x="380" y="22" width="3" height="56"/><rect x="385" y="21" width="3" height="58"/><rect x="390" y="21" width="3" height="58"/><rect x="395" y="11.5" width="3" height="77"/><rect x="400" y="37" width="3" height="26"/><rect x="405" y="39.5" width="3" height="21"/><rect x="410" y="31" width="3" height="38"/><rect x="415" y="33" width="3" height="34"/><rect x="420" y="25.5" width="3" height="49"/><rect x="425" y="14.5" width="3" height="71"/><rect x="430" y="3.5" width="3" height="93"/><rect x="435" y="7" width="3" height="86"/><rect x="440" y="6" width="3" height="88"/><rect x="445" y="4.5" width="3" height="91"/><rect x="450" y="4" width="3" height="92"/><rect x="455" y="9" width="3" height="82"/><rect x="460" y="9.5" width="3" height="81"/><rect x="465" y="4" width="3" height="92"/><rect x="470" y="0" width="3" height="100"/><rect x="475" y="6.5" width="3" height="87"/><rect x="480" y="5.5" width="3" height="89"/><rect x="485" y="3.5" width="3" height="93"/><rect x="490" y="3.5" width="3" height="93"/><rect x="495" y="6" width="3" height="88"/><rect x="500" y="6" width="3" height="88"/><rect x="505" y="2.5" width="3" height="95"/><rect x="510" y="0.5" width="3" height="99"/><rect x="515" y="5" width="3" height="90"/><rect x="520" y="1" width="3" height="98"/><rect x="525" y="0.5" width="3" height="99"/><rect x="530" y="2.5" width="3" height="95"/><rect x="535" y="5.5" width="3" height="89"/><rect x="540" y="7" width="3" height="86"/><rect x="545" y="13" width="3" height="74"/><rect x="550" y="3.5" width="3" height="93"/><rect x="555" y="26" width="3" height="48"/><rect x="560" y="29.5" width="3" height="41"/><rect x="565" y="31" width="3" height="38"/><rect x="570" y="37.5" width="3" height="25"/><rect x="575" y="36.5" width="3" height="27"/><rect x="580" y="35" width="3" height="30"/><rect x="585" y="42.5" width="3" height="15"/><rect x="590" y="47.5" width="3" height="5"/><rect x="595" y="48.5" width="3" height="3"/></svg><div class="played"><svg viewBox="0 0 598 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0" y="44.5" width="3" height="11"/><rect x="5" y="29" width="3" height="42"/><rect x="10" y="30" width="3" height="40"/><rect x="15" y="25" width="3" height="50"/><rect x="20" y="26" width="3" height="48"/><rect x="25" y="27" width="3" height="46"/><rect x="30" y="27" width="3" height="46"/><rect x="35" y="30.5" width="3" height="39"/><rect x="40" y="31.5" width="3" height="37"/><rect x="45" y="26" width="3" height="48"/><rect x="50" y="23" width="3" height="54"/><rect x="55" y="20" width="3" height="60"/><rect x="60" y="26.5" width="3" height="47"/><rect x="65" y="19" width="3" height="62"/><rect x="70" y="24.5" width="3" height="51"/><rect x="75" y="22.5" width="3" height="55"/><rect x="80" y="22.5" width="3" height="55"/><rect x="85" y="20.5" width="3" height="59"/><rect x="90" y="22" width="3" height="56"/><rect x="95" y="22" width="3" height="56"/><rect x="100" y="22.5" width="3" height="55"/><rect x="105" y="21" width="3" height="58"/><rect x="110" y="21.5" width="3" height="57"/><rect x="115" y="19" width="3" height="62"/><rect x="120" y="19.5" width="3" height="61"/><rect x="125" y="11" width="3" height="78"/><rect x="130" y="18" width="3" height="64"/><rect x="135" y="17" width="3" height="66"/><rect x="140" y="17" width="3" height="66"/><rect x="145" y="13.5" width="3" height="73"/><rect x="150" y="19.5" width="3" height="61"/><rect x="155" y="17.5" width="3" height="65"/><rect x="160" y="21" width="3" height="58"/><rect x="165" y="10" width="3" height="80"/><rect x="170" y="14" width="3" height="72"/><rect x="175" y="20.5" width="3" height="59"/><rect x="180" y="29" width="3" height="42"/><rect x="185" y="23" width="3" height="54"/><rect x="190" y="27" width="3" height="46"/><rect x="195" y="29.5" width="3" height="41"/><rect x="200" y="27.5" width="3" height="45"/><rect x="205" y="25" width="3" height="50"/><rect x="210" y="23.5" width="3" height="53"/><rect x="215" y="19.5" width="3" height="61"/><rect x="220" y="27" width="3" height="46"/><rect x="225" y="20" width="3" height="60"/><rect x="230" y="27.5" width="3" height="45"/><rect x="235" y="28.5" width="3" height="43"/><rect x="240" y="26.5" width="3" height="47"/><rect x="245" y="25" width="3" height="50"/><rect x="250" y="23" width="3" height="54"/><rect x="255" y="26" width="3" height="48"/><rect x="260" y="24" width="3" height="52"/><rect x="265" y="28" width="3" height="44"/><rect x="270" y="18" width="3" height="64"/><rect x="275" y="6" width="3" height="88"/><rect x="280" y="12.5" width="3" height="75"/><rect x="285" y="10.5" width="3" height="79"/><rect x="290" y="7" width="3" height="86"/><rect x="295" y="8.5" width="3" height="83"/><rect x="300" y="11.5" width="3" height="77"/><rect x="305" y="9" width="3" height="82"/><rect x="310" y="5" width="3" height="90"/><rect x="315" y="6" width="3" height="88"/><rect x="320" y="8" width="3" height="84"/><rect x="325" y="8.5" width="3" height="83"/><rect x="330" y="4" width="3" height="92"/><rect x="335" y="8" width="3" height="84"/><rect x="340" y="9" width="3" height="82"/><rect x="345" y="8" width="3" height="84"/><rect x="350" y="4" width="3" height="92"/><rect x="355" y="7" width="3" height="86"/><rect x="360" y="8" width="3" height="84"/><rect x="365" y="6" width="3" height="88"/><rect x="370" y="19" width="3" height="62"/><rect x="375" y="21.5" width="3" height="57"/><rect x="380" y="22" width="3" height="56"/><rect x="385" y="21" width="3" height="58"/><rect x="390" y="21" width="3" height="58"/><rect x="395" y="11.5" width="3" height="77"/><rect x="400" y="37" width="3" height="26"/><rect x="405" y="39.5" width="3" height="21"/><rect x="410" y="31" width="3" height="38"/><rect x="415" y="33" width="3" height="34"/><rect x="420" y="25.5" width="3" height="49"/><rect x="425" y="14.5" width="3" height="71"/><rect x="430" y="3.5" width="3" height="93"/><rect x="435" y="7" width="3" height="86"/><rect x="440" y="6" width="3" height="88"/><rect x="445" y="4.5" width="3" height="91"/><rect x="450" y="4" width="3" height="92"/><rect x="455" y="9" width="3" height="82"/><rect x="460" y="9.5" width="3" height="81"/><rect x="465" y="4" width="3" height="92"/><rect x="470" y="0" width="3" height="100"/><rect x="475" y="6.5" width="3" height="87"/><rect x="480" y="5.5" width="3" height="89"/><rect x="485" y="3.5" width="3" height="93"/><rect x="490" y="3.5" width="3" height="93"/><rect x="495" y="6" width="3" height="88"/><rect x="500" y="6" width="3" height="88"/><rect x="505" y="2.5" width="3" height="95"/><rect x="510" y="0.5" width="3" height="99"/><rect x="515" y="5" width="3" height="90"/><rect x="520" y="1" width="3" height="98"/><rect x="525" y="0.5" width="3" height="99"/><rect x="530" y="2.5" width="3" height="95"/><rect x="535" y="5.5" width="3" height="89"/><rect x="540" y="7" width="3" height="86"/><rect x="545" y="13" width="3" height="74"/><rect x="550" y="3.5" width="3" height="93"/><rect x="555" y="26" width="3" height="48"/><rect x="560" y="29.5" width="3" height="41"/><rect x="565" y="31" width="3" height="38"/><rect x="570" y="37.5" width="3" height="25"/><rect x="575" y="36.5" width="3" height="27"/><rect x="580" y="35" width="3" height="30"/><rect x="585" y="42.5" width="3" height="15"/><rect x="590" y="47.5" width="3" height="5"/><rect x="595" y="48.5" width="3" height="3"/></svg></div><input type="range" min="0" max="209" value="0" step="1" aria-label="Posisi putar Urban Betawi Kontradiktif"></div>
+      <p class="audio-error" role="status" hidden>Audionya tidak bisa dimuat. Pastikan folder audio ada di samping halaman ini.</p></div>
+    </div>
+<div class="track" data-audio="audio/fragmen.mp3" data-name="Fragmen">
+      <button type="button" class="play-audio" aria-label="Putar Fragmen"><span class="i-play"><svg class="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16l13-8Z"/></svg></span><span class="i-pause"><svg class="i-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg></span></button>
+      <div class="track-body"><div class="track-head"><h3>Fragmen</h3><span class="time"><span class="now">0.00</span> / 3.54</span></div>
+      <div class="wave"><svg viewBox="0 0 598 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0" y="43.5" width="3" height="13"/><rect x="5" y="39" width="3" height="22"/><rect x="10" y="35" width="3" height="30"/><rect x="15" y="27.5" width="3" height="45"/><rect x="20" y="16" width="3" height="68"/><rect x="25" y="28.5" width="3" height="43"/><rect x="30" y="40.5" width="3" height="19"/><rect x="35" y="28.5" width="3" height="43"/><rect x="40" y="28" width="3" height="44"/><rect x="45" y="32" width="3" height="36"/><rect x="50" y="25" width="3" height="50"/><rect x="55" y="43.5" width="3" height="13"/><rect x="60" y="44" width="3" height="12"/><rect x="65" y="43" width="3" height="14"/><rect x="70" y="20" width="3" height="60"/><rect x="75" y="12.5" width="3" height="75"/><rect x="80" y="5.5" width="3" height="89"/><rect x="85" y="11" width="3" height="78"/><rect x="90" y="30.5" width="3" height="39"/><rect x="95" y="28.5" width="3" height="43"/><rect x="100" y="40.5" width="3" height="19"/><rect x="105" y="29" width="3" height="42"/><rect x="110" y="38.5" width="3" height="23"/><rect x="115" y="23" width="3" height="54"/><rect x="120" y="36" width="3" height="28"/><rect x="125" y="29" width="3" height="42"/><rect x="130" y="36" width="3" height="28"/><rect x="135" y="31.5" width="3" height="37"/><rect x="140" y="36" width="3" height="28"/><rect x="145" y="30" width="3" height="40"/><rect x="150" y="33.5" width="3" height="33"/><rect x="155" y="22" width="3" height="56"/><rect x="160" y="28.5" width="3" height="43"/><rect x="165" y="26.5" width="3" height="47"/><rect x="170" y="29.5" width="3" height="41"/><rect x="175" y="27.5" width="3" height="45"/><rect x="180" y="31.5" width="3" height="37"/><rect x="185" y="29" width="3" height="42"/><rect x="190" y="27.5" width="3" height="45"/><rect x="195" y="25" width="3" height="50"/><rect x="200" y="21.5" width="3" height="57"/><rect x="205" y="23" width="3" height="54"/><rect x="210" y="23.5" width="3" height="53"/><rect x="215" y="24" width="3" height="52"/><rect x="220" y="23" width="3" height="54"/><rect x="225" y="24" width="3" height="52"/><rect x="230" y="24" width="3" height="52"/><rect x="235" y="20" width="3" height="60"/><rect x="240" y="20" width="3" height="60"/><rect x="245" y="22.5" width="3" height="55"/><rect x="250" y="24" width="3" height="52"/><rect x="255" y="23" width="3" height="54"/><rect x="260" y="23.5" width="3" height="53"/><rect x="265" y="18.5" width="3" height="63"/><rect x="270" y="18" width="3" height="64"/><rect x="275" y="16.5" width="3" height="67"/><rect x="280" y="14.5" width="3" height="71"/><rect x="285" y="18" width="3" height="64"/><rect x="290" y="18" width="3" height="64"/><rect x="295" y="18" width="3" height="64"/><rect x="300" y="17" width="3" height="66"/><rect x="305" y="19" width="3" height="62"/><rect x="310" y="18" width="3" height="64"/><rect x="315" y="14.5" width="3" height="71"/><rect x="320" y="17" width="3" height="66"/><rect x="325" y="16" width="3" height="68"/><rect x="330" y="16.5" width="3" height="67"/><rect x="335" y="16" width="3" height="68"/><rect x="340" y="9.5" width="3" height="81"/><rect x="345" y="17" width="3" height="66"/><rect x="350" y="16.5" width="3" height="67"/><rect x="355" y="16.5" width="3" height="67"/><rect x="360" y="9" width="3" height="82"/><rect x="365" y="16" width="3" height="68"/><rect x="370" y="15.5" width="3" height="69"/><rect x="375" y="15.5" width="3" height="69"/><rect x="380" y="10.5" width="3" height="79"/><rect x="385" y="16.5" width="3" height="67"/><rect x="390" y="15.5" width="3" height="69"/><rect x="395" y="17" width="3" height="66"/><rect x="400" y="9" width="3" height="82"/><rect x="405" y="16" width="3" height="68"/><rect x="410" y="15.5" width="3" height="69"/><rect x="415" y="16" width="3" height="68"/><rect x="420" y="10" width="3" height="80"/><rect x="425" y="14.5" width="3" height="71"/><rect x="430" y="15" width="3" height="70"/><rect x="435" y="14" width="3" height="72"/><rect x="440" y="10.5" width="3" height="79"/><rect x="445" y="8.5" width="3" height="83"/><rect x="450" y="9.5" width="3" height="81"/><rect x="455" y="9.5" width="3" height="81"/><rect x="460" y="8.5" width="3" height="83"/><rect x="465" y="8.5" width="3" height="83"/><rect x="470" y="9" width="3" height="82"/><rect x="475" y="8.5" width="3" height="83"/><rect x="480" y="8" width="3" height="84"/><rect x="485" y="7.5" width="3" height="85"/><rect x="490" y="8.5" width="3" height="83"/><rect x="495" y="9.5" width="3" height="81"/><rect x="500" y="8" width="3" height="84"/><rect x="505" y="8" width="3" height="84"/><rect x="510" y="7.5" width="3" height="85"/><rect x="515" y="8.5" width="3" height="83"/><rect x="520" y="7.5" width="3" height="85"/><rect x="525" y="5" width="3" height="90"/><rect x="530" y="3.5" width="3" height="93"/><rect x="535" y="0" width="3" height="100"/><rect x="540" y="0.5" width="3" height="99"/><rect x="545" y="1.5" width="3" height="97"/><rect x="550" y="14.5" width="3" height="71"/><rect x="555" y="29" width="3" height="42"/><rect x="560" y="45.5" width="3" height="9"/><rect x="565" y="48.5" width="3" height="3"/><rect x="570" y="48.5" width="3" height="3"/><rect x="575" y="48.5" width="3" height="3"/><rect x="580" y="48.5" width="3" height="3"/><rect x="585" y="48.5" width="3" height="3"/><rect x="590" y="48.5" width="3" height="3"/><rect x="595" y="48.5" width="3" height="3"/></svg><div class="played"><svg viewBox="0 0 598 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0" y="43.5" width="3" height="13"/><rect x="5" y="39" width="3" height="22"/><rect x="10" y="35" width="3" height="30"/><rect x="15" y="27.5" width="3" height="45"/><rect x="20" y="16" width="3" height="68"/><rect x="25" y="28.5" width="3" height="43"/><rect x="30" y="40.5" width="3" height="19"/><rect x="35" y="28.5" width="3" height="43"/><rect x="40" y="28" width="3" height="44"/><rect x="45" y="32" width="3" height="36"/><rect x="50" y="25" width="3" height="50"/><rect x="55" y="43.5" width="3" height="13"/><rect x="60" y="44" width="3" height="12"/><rect x="65" y="43" width="3" height="14"/><rect x="70" y="20" width="3" height="60"/><rect x="75" y="12.5" width="3" height="75"/><rect x="80" y="5.5" width="3" height="89"/><rect x="85" y="11" width="3" height="78"/><rect x="90" y="30.5" width="3" height="39"/><rect x="95" y="28.5" width="3" height="43"/><rect x="100" y="40.5" width="3" height="19"/><rect x="105" y="29" width="3" height="42"/><rect x="110" y="38.5" width="3" height="23"/><rect x="115" y="23" width="3" height="54"/><rect x="120" y="36" width="3" height="28"/><rect x="125" y="29" width="3" height="42"/><rect x="130" y="36" width="3" height="28"/><rect x="135" y="31.5" width="3" height="37"/><rect x="140" y="36" width="3" height="28"/><rect x="145" y="30" width="3" height="40"/><rect x="150" y="33.5" width="3" height="33"/><rect x="155" y="22" width="3" height="56"/><rect x="160" y="28.5" width="3" height="43"/><rect x="165" y="26.5" width="3" height="47"/><rect x="170" y="29.5" width="3" height="41"/><rect x="175" y="27.5" width="3" height="45"/><rect x="180" y="31.5" width="3" height="37"/><rect x="185" y="29" width="3" height="42"/><rect x="190" y="27.5" width="3" height="45"/><rect x="195" y="25" width="3" height="50"/><rect x="200" y="21.5" width="3" height="57"/><rect x="205" y="23" width="3" height="54"/><rect x="210" y="23.5" width="3" height="53"/><rect x="215" y="24" width="3" height="52"/><rect x="220" y="23" width="3" height="54"/><rect x="225" y="24" width="3" height="52"/><rect x="230" y="24" width="3" height="52"/><rect x="235" y="20" width="3" height="60"/><rect x="240" y="20" width="3" height="60"/><rect x="245" y="22.5" width="3" height="55"/><rect x="250" y="24" width="3" height="52"/><rect x="255" y="23" width="3" height="54"/><rect x="260" y="23.5" width="3" height="53"/><rect x="265" y="18.5" width="3" height="63"/><rect x="270" y="18" width="3" height="64"/><rect x="275" y="16.5" width="3" height="67"/><rect x="280" y="14.5" width="3" height="71"/><rect x="285" y="18" width="3" height="64"/><rect x="290" y="18" width="3" height="64"/><rect x="295" y="18" width="3" height="64"/><rect x="300" y="17" width="3" height="66"/><rect x="305" y="19" width="3" height="62"/><rect x="310" y="18" width="3" height="64"/><rect x="315" y="14.5" width="3" height="71"/><rect x="320" y="17" width="3" height="66"/><rect x="325" y="16" width="3" height="68"/><rect x="330" y="16.5" width="3" height="67"/><rect x="335" y="16" width="3" height="68"/><rect x="340" y="9.5" width="3" height="81"/><rect x="345" y="17" width="3" height="66"/><rect x="350" y="16.5" width="3" height="67"/><rect x="355" y="16.5" width="3" height="67"/><rect x="360" y="9" width="3" height="82"/><rect x="365" y="16" width="3" height="68"/><rect x="370" y="15.5" width="3" height="69"/><rect x="375" y="15.5" width="3" height="69"/><rect x="380" y="10.5" width="3" height="79"/><rect x="385" y="16.5" width="3" height="67"/><rect x="390" y="15.5" width="3" height="69"/><rect x="395" y="17" width="3" height="66"/><rect x="400" y="9" width="3" height="82"/><rect x="405" y="16" width="3" height="68"/><rect x="410" y="15.5" width="3" height="69"/><rect x="415" y="16" width="3" height="68"/><rect x="420" y="10" width="3" height="80"/><rect x="425" y="14.5" width="3" height="71"/><rect x="430" y="15" width="3" height="70"/><rect x="435" y="14" width="3" height="72"/><rect x="440" y="10.5" width="3" height="79"/><rect x="445" y="8.5" width="3" height="83"/><rect x="450" y="9.5" width="3" height="81"/><rect x="455" y="9.5" width="3" height="81"/><rect x="460" y="8.5" width="3" height="83"/><rect x="465" y="8.5" width="3" height="83"/><rect x="470" y="9" width="3" height="82"/><rect x="475" y="8.5" width="3" height="83"/><rect x="480" y="8" width="3" height="84"/><rect x="485" y="7.5" width="3" height="85"/><rect x="490" y="8.5" width="3" height="83"/><rect x="495" y="9.5" width="3" height="81"/><rect x="500" y="8" width="3" height="84"/><rect x="505" y="8" width="3" height="84"/><rect x="510" y="7.5" width="3" height="85"/><rect x="515" y="8.5" width="3" height="83"/><rect x="520" y="7.5" width="3" height="85"/><rect x="525" y="5" width="3" height="90"/><rect x="530" y="3.5" width="3" height="93"/><rect x="535" y="0" width="3" height="100"/><rect x="540" y="0.5" width="3" height="99"/><rect x="545" y="1.5" width="3" height="97"/><rect x="550" y="14.5" width="3" height="71"/><rect x="555" y="29" width="3" height="42"/><rect x="560" y="45.5" width="3" height="9"/><rect x="565" y="48.5" width="3" height="3"/><rect x="570" y="48.5" width="3" height="3"/><rect x="575" y="48.5" width="3" height="3"/><rect x="580" y="48.5" width="3" height="3"/><rect x="585" y="48.5" width="3" height="3"/><rect x="590" y="48.5" width="3" height="3"/><rect x="595" y="48.5" width="3" height="3"/></svg></div><input type="range" min="0" max="234" value="0" step="1" aria-label="Posisi putar Fragmen"></div>
+      <p class="audio-error" role="status" hidden>Audionya tidak bisa dimuat. Pastikan folder audio ada di samping halaman ini.</p></div>
+    </div></div>
+      <div class="works-grid"><a class="piece" href="https://www.youtube.com/watch?v=2oF-628lAV4" target="_blank" rel="noopener noreferrer">
+      <div class="photo"><img loading="lazy" src="foto/fraktur-market.jpg" alt="Gambar pembuka Soundscape Tangerang Selatan" width="1280" height="720"><span class="play"><svg class="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16l13-8Z"/></svg></span></div>
+      <div><h3>Fraktur Market</h3>
+      <p class="facts">2026, 7 menit, YouTube</p>
+      <p>Berangkat dari bunyi pasar. Dibawakan di Soundscape Tangsel, 28 November 2026.</p></div>
+    </a>
+<a class="piece" href="https://www.youtube.com/watch?v=JwmTGe6G0x4" target="_blank" rel="noopener noreferrer">
+      <div class="photo"><img loading="lazy" src="foto/u-turn.jpg" alt="M. Ramdhani M di balik laptop dan pengendali bunyi, di samping dua mikrofon" width="1280" height="720"><span class="play"><svg class="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16l13-8Z"/></svg></span></div>
+      <div><h3>U-Turn</h3>
+      <p class="facts">2024, 35 menit, YouTube</p>
+      <p>Karya solo audio-performatif, dimainkan dalam program Unloading bersama Lab Teater Ciputat.</p></div>
+    </a>
+<a class="piece" href="https://www.youtube.com/watch?v=10keZe8Gc0k" target="_blank" rel="noopener noreferrer">
+      <div class="photo"><img loading="lazy" src="foto/frekuensi.jpg" alt="Meja bunyi dengan laptop di ruang pertunjukan" width="1280" height="720"><span class="play"><svg class="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16l13-8Z"/></svg></span></div>
+      <div><h3>Frekuensi di Tabir Jendela</h3>
+      <p class="facts">2025, 1 jam 3 menit, YouTube</p>
+      <p>Tentang Tangerang Selatan dulu, sekarang, dan nanti. Bersama Daud Catur Wicaksono, di City Gallery Tangerang Selatan dalam rangkaian Noise://Tangsel, 8 dan 9 November 2025. Didukung hibah FPK, BPK Wilayah VIII.</p></div>
+    </a></div>
+      <div class="press" id="liputan"><h3>Liputan</h3><a class="press-item" href="https://dikbud.tangerangselatankota.go.id/main/news/view/175" target="_blank" rel="noopener noreferrer">
+      <p class="facts">Dikbud Kota Tangerang Selatan, 13 November 2025</p>
+      <div><h4>Dikbud Tangsel Dukung Pentas “Frekuensi di Tabir Jendela”</h4><p>Berita tentang pentas bersama Lab Teater Ciputat di City Gallery Tangerang Selatan, dengan bunyi sebagai ruang untuk merenung.</p></div>
+    </a>
+<a class="press-item" href="https://kabarpangandaran.pikiran-rakyat.com/hiburan/pr-3228918266/ramdhaninov-sukses-gelar-u-turn-dalam-acara-unloading-oleh-lab-teater-ciputat" target="_blank" rel="noopener noreferrer">
+      <p class="facts">Kabar Pangandaran, Pikiran Rakyat Media Network</p>
+      <div><h4>Ramdhaninov Sukses Gelar U-Turn dalam Acara Unloading oleh Lab Teater Ciputat</h4><p>Berita tentang karya solo audio-performatif U-Turn. Ramdhaninov adalah nama yang dulu saya pakai.</p><img loading="lazy" src="foto/u-turn-pentas.jpg" alt="M. Ramdhani M di depan mikrofon, dengan proyeksi jalan dan gedung kota di belakangnya" width="1400" height="788"></div>
+    </a></div>
+    </div>
+  </section>
+  <section class="work series-band" id="eksplorasi" aria-labelledby="judul-eksplorasi">
+    <div class="wrap split">
+      <div class="intro">
+        <p class="label">Praktik</p>
+        <h2 id="judul-eksplorasi">Ruang <em>eksplorasi</em></h2>
+        <blockquote>“Ada residu dan ruang yang begitu kontemplatif.”</blockquote>
+      </div>
+      <div class="domains"><details id="rekaman-lapangan" open>
+      <summary><span>Rekaman lapangan</span><i lang="en">Field recording</i></summary>
+      <div class="focus-text">
+        <p>Stasiun, pasar, dan rumah tua di Lengkong adalah tiga tempat yang pernah saya rekam. Letak mikrofon, jam merekam, dan kapan tombol dihentikan ikut menentukan apa yang masuk ke arsip.</p>
+        <a class="line-link" href="lanskap-suara.html">Baca catatan tentang arsip bunyi</a>
+      </div>
+    </details>
+        <details id="lanskap-bunyi">
+      <summary><span>Lanskap bunyi</span><i lang="en">Soundscape</i></summary>
+      <div class="focus-text">
+        <p>Pasar yang sama terdengar berbeda pada pukul lima pagi dan sebelas siang. Cara orang menawar, bahasa yang dipakai, dan jarak jalan raya bisa dikenali lewat telinga.</p>
+        <a class="line-link" href="lanskap-suara.html#tempat">Jelajahi bunyi sebuah tempat</a>
+      </div>
+    </details>
+        <details id="seni-pertunjukan">
+      <summary><span>Seni pertunjukan</span><i lang="en">Performing arts</i></summary>
+      <div class="focus-text">
+        <p>Saya menata musik untuk Teater eL Na’ma sejak 2006, Teater Mandiri sejak 2015, dan sejumlah produksi Lab Teater Ciputat. Di panggung, kadang tugas musik justru berhenti, supaya napas aktor terdengar.</p>
+        <a class="line-link" href="musik-teater.html">Baca Musik dalam Teater</a>
+      </div>
+    </details>
+        <details id="meditasi-bunyi">
+      <summary><span>Meditasi bunyi</span><i lang="en">Sonic meditation</i></summary>
+      <div class="focus-text">
+        <p>Biasanya perhatian kita tertuju pada bunyi yang paling keras. Coba ikuti bunyi yang paling pelan di sekitar Anda. Saat bunyi itu hilang, apa yang masih terdengar?</p>
+        <a class="line-link" href="lanskap-suara.html#meditasi">Baca tentang mendengar kembali</a>
+      </div>
+    </details>
+        <details id="riset-esai">
+      <summary><span>Riset dan esai</span><i lang="en">Research &amp; essays</i></summary>
+      <div class="focus-text">
+        <p>Bagaimana bunyi ibadah terdengar dari dalam rumah, di jalan, atau melalui earphone? Pertanyaan ini menjadi titik berangkat riset saya tentang kehidupan sehari-hari di Tangerang Selatan.</p>
+        <a class="line-link" href="medan-ritual.html">Baca Menjelajahi Medan Ritual Hari Ini</a>
+      </div>
+    </details></div>
+    </div>
+  </section>
+  <section class="wrap picks" id="pilihan" aria-labelledby="judul-pilihan">
+    <div class="row">
+      <h2 id="judul-pilihan">Tulisan <em>pilihan</em></h2>
+      <a class="line-link" href="tulisan.html">Semua tulisan <svg class="i-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h.5M8 5h13M3 12h.5M8 12h13M3 19h.5M8 19h13"/></svg></a>
+    </div>
+    <div class="grid"><a class="feature" href="lanskap-suara.html">
+      <div class="photo"><img loading="lazy" src="foto/tangselaras-2027.jpg" alt="Poster Tangselaras 2027, arsip bunyi dan harmoni." width="720" height="450"></div>
+      <span class="kicker">Musik<span>2 menit baca</span></span>
+      <h3>Lanskap Suara sebagai Arsip, Masa ke Masa</h3>
+      <p>Foto menyimpan wajah kota. Siapa yang menyimpan bunyinya?</p>
+    </a>
+<a class="feature" href="musik-teater.html">
+      <div class="photo"><img loading="lazy" src="foto/noise-tangsel.jpg" alt="Pentas Frekuensi di Tabir Jendela, Noise://Tangsel, 2025." width="720" height="450"></div>
+      <span class="kicker">Teater<span>2 menit baca</span></span>
+      <h3>Musik dalam Teater</h3>
+      <p>Apa kerja musik di panggung, dan kapan ia lebih baik diam.</p>
+    </a>
+<a class="feature" href="mistisisme-islam.html">
+      <div class="photo"><img loading="lazy" src="foto/mistisisme-bersama.jpg" alt="Foto bersama di depan dinding bermural." width="720" height="450"></div>
+      <span class="kicker">Musik dan spiritual<span>3 menit baca</span></span>
+      <h3>Musik dan Mistisisme Islam</h3>
+      <p>Tafsir atas gagasan Hazrat Inayat Khan.</p>
+    </a></div>
+  </section>
+  <section class="series-band">
+    <div class="wrap split spiritual" id="spiritual" aria-labelledby="judul-spiritual">
+      <div class="intro">
+        <p class="label">Seri tulisan</p>
+        <h2 id="judul-spiritual">Musik dan <em>spiritual</em></h2>
+        <p>Di mana letak pengalaman spiritual dalam musik? Dalam nada, syair, atau cara kita mendengarkan? Saya menulis seri ini sebagai pemusik. Untuk persoalan hukum agama, tulisan ini bukan fatwa.</p>
+        <a class="line-link" href="tulisan.html?topik=Musik+dan+spiritual">Baca seluruh seri</a>
+      </div>
+      <div class="index-list"><a href="musik-religi.html"><h3>Musik Religi: Apakah Musik Beragama?</h3><p>Di mana letak agamanya: di nada, di lirik, atau di pendengarnya.</p></a>
+<a href="suara-zikir.html"><h3>Pengaruh Suara Zikir dalam Kehidupan Manusia</h3><p>Zikir sebagai ibadah, dan zikir sebagai peristiwa bunyi.</p></a>
+<a href="hukum-musik.html"><h3>Apakah Islam Membolehkan Musik?</h3><p>Kajian dalil dan perbedaan pendapat ulama.</p></a>
+<a href="medan-ritual.html"><h3>Menjelajahi Medan Ritual Hari Ini</h3><p>Intisari buku riset tentang bunyi Islam di Tangerang Selatan.</p></a>
+<a href="mengenal-tuhan.html"><h3>Dengan Musik Apa Aku Bisa Mengenal Tuhan?</h3><p>Mungkin yang perlu dicari bukan lagunya, melainkan cara mendengarnya.</p></a>
+<a href="musiqa-al-kabir.html"><h3>Mengenal Kitab al-Musiqa al-Kabir</h3><p>Ketika seorang filsuf Muslim menulis musik sebagai ilmu.</p></a>
+<a href="asal-biola.html"><h3>Biola Aslinya dari Mana?</h3><p>Dari Italia abad ke-16, lewat jalan yang jauh lebih panjang.</p></a>
+<a href="biola-meditasi.html"><h3>Biola sebagai Meditasi</h3><p>Satu nada panjang, dibandingkan dengan rebab.</p></a>
+<a href="sama-dan-zikir.html"><h3>Sama&#x27; dan Zikir Berjamaah</h3><p>Yang satu belajar mendengar, yang lain belajar bersuara bersama.</p></a>
+<a href="asy-syuara.html"><h3>Asy-Syu&#x27;ara: Teguran untuk Penyair, Cermin untuk Seniman</h3><p>Membaca empat ayat terakhir surah para penyair.</p></a>
+<a href="hancurkan-alat-musik.html"><h3>Hancurkan Alat Musikmu?</h3><p>Tentang tobat, kekuasaan, dan kesombongan yang bisa berada di dua sisi.</p></a></div>
+    </div>
+  </section>
+</main>
+
+  <footer id="kontak">
+    <div class="wrap">
+      <div class="foot-main">
+        <div>
+          <h2 class="label">Kontak</h2>
+          <a class="email" href="mailto:muhammadramdhanim@gmail.com">muhammadramdhanim@gmail.com</a>
+          <p>Tangerang Selatan</p>
+        </div>
+        <div class="social">
+          <a href="https://www.instagram.com/ramdhanlabs/" rel="noopener noreferrer" target="_blank"><svg class="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8q5 0 5 5v8q0 5-5 5H8q-5 0-5-5V8q0-5 5-5ZM16 12a4 4 0 1 0-8 0 4 4 0 1 0 8 0Zm1-5h.5"/></svg> Instagram</a>
+          <a href="https://www.youtube.com/@ramdhanlabs" rel="noopener noreferrer" target="_blank"><svg class="i-youtube" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12c0 7 0 7-10 7S2 19 2 12s0-7 10-7 10 0 10 7ZM10 9v6l5-3Z"/></svg> YouTube</a>
+        </div>
+      </div>
+      <p class="motto" lang="en">Listening to the World Within.</p>
+      <p class="ai-note">Draf esai dan poster di situs ini dibuat dengan bantuan AI.</p>
+      <div class="foot-base"><a href="index.html" aria-label="ramdhanlabs, beranda"><img src="aksara.svg" alt="ramdhanlabs" width="148" height="37"></a><span>© M. Ramdhani M</span><a href="#atas">Ke atas</a></div>
+    </div>
+  </footer>
+  <dialog id="pencarian" aria-labelledby="judul-cari">
+    <div class="finder">
+      <div class="row">
+        <h2 id="judul-cari">Cari tulisan</h2>
+        <button class="icon-btn close" type="button" aria-label="Tutup pencarian"><svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14m0-14L5 19"/></svg></button>
+      </div>
+      <label class="field"><svg class="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 10.5a7 7 0 1 1-14 0 7 7 0 1 1 14 0ZM16 16l5 5"/></svg><input id="cari-cepat" type="search" autofocus autocomplete="off" aria-label="Cari di seluruh tulisan" placeholder="Judul atau kata kunci"></label>
+      <p class="finder-count" aria-live="polite"></p>
+      <div id="hasil"></div>
+      <a class="line-link" href="tulisan.html">Buka arsip tulisan</a>
+    </div>
+  </dialog>
 </body>
 </html>
